@@ -1,4 +1,4 @@
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/Dept_CSE_JU.png)
+![Capture](https://github.com/JU-CSE-28/Agile-Scrum-Project/blob/main/Agile-Scrum/images/cse.png)
 
 * Ahsan Habib Rasel - AHR <br/>
 * Umme Faria Moon - UFM <br/> 
