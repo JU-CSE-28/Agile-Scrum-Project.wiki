@@ -1,8 +1,8 @@
 # Meeting Agenda 1
 
-**Date**: [Insert Date]
-**Time**: [Insert Time]
-**Location**: [Insert Location]
+**Date**: [10-July-2023]
+**Time**: [12:18pm]
+**Location**: [cse lab]
 
 ## Agenda
 
