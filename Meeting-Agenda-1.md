@@ -14,7 +14,7 @@
 ## General Items
 * Allocate every members (UFM,AHR,SM,MU ) to complete the followings:
 > 1.**UFM**-Create user interface for Sign up/ Registration.                                                                                                               
-> 2.**AHR**-Create user interface for Login and Authentication.
+> 2.**AHR**-Create user interface for Login and Authentication.                                                                                                   
 > 3.**SM**-
 > 4.**MU**-
 
