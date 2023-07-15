@@ -15,6 +15,6 @@
 * Allocate every members (UFM,AHR,SM,MU ) to complete the followings:
 > 1.**UFM**-Create user interface for Sign up/ Registration.                                                                                                               
 > 2.**AHR**-Create user interface for Login and Authentication.                                                                                                   
-> 3.**SM**-
-> 4.**MU**-
+> 3.**SM**-Add New Course                                                                                                                                             
+> 4.**MU**-Course update, delete.
 
