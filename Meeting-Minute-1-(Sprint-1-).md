@@ -1,5 +1,5 @@
 **Date/Location:** 20-February-2021 <br/>
-**Attendees:**  Munia(MIM), Sohana (RRS), Munny (IJM), Prema(TTP) <br/>
+**Attendees:**  Umme Fariha Moon(UFM), Ahsan Habib Rasel (AHR), MD. Minhaz Uddin (MMU), Sakib Mollah(SM) <br/>
 **Start Time:** 8.00pm<br/>
 **End Time:** 10.10pm<br/>
 
@@ -14,8 +14,8 @@ Actions
 
 |           Action                                |     Allocated team member(s)    |  deadline  |
 |:-----------------------------------------------:|:-------------------------------:|:----------:|
-| User story (Search &Recommend Products)         |  IJM                            | 22/02/2021 |
-| Offer, Review & Report                          |  RRS                            | 22/02/2021 |
-| Product description and sorting products        |  MSA                            | 22/02/2021 |
-| Exchange, Red User Info, Payment and Cashback   | MIM                             | 22/02/2021 |
-| Shipping, Delivery Report                       |  TTP                            | 22/02/2021 |
+| User story (Search &Recommend Products)         |  UFM                            | 22/02/2021 |
+| Offer, Review & Report                          |  AHR                            | 22/02/2021 |
+| Product description and sorting products        |  MMU                            | 22/02/2021 |
+| Exchange, Red User Info, Payment and Cashback   | SM                             | 22/02/2021 |
+| Shipping, Delivery Report                       |  MMU                            | 22/02/2021 |
