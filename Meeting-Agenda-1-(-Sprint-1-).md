@@ -10,7 +10,7 @@ Decisions Needed
 ================
 * Decision about "As a User what she/he will expect from our system"  
 
-* Decision about "How to make a User Story".
+* Decision about "How to implement our UI".
 
 General Items
 =============
