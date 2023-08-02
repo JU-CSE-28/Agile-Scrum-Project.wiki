@@ -1,9 +1,9 @@
 # Meeting Agenda
-#### Date/Location: 2-January-2022, Café, JU
+#### Date/Location: 2-August-2023, zoom
 
  Information Updates/Reminders
 =============================
-* Till 11:59 am 2-01-2022, we are going to push our assigned UI in git.
+* Till 10:30 pm 2-08-2023, we are going to implement our assigned UI.
 
 
 Decisions Needed
