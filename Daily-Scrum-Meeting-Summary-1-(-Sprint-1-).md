@@ -1,7 +1,7 @@
 # Scrum Summary<br>
-#### Date/Location: 1-August-2023, Google Meet<br>
+#### Date/Location: 3-August-2023, CSE Department<br>
 #### Frequency: Daily<br>
-#### Meeting length: 20 minutes <br>
+#### Meeting length: 10 minutes <br>
 
 ## MIM  
 Daily Task Progress:
