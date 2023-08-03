@@ -3,7 +3,8 @@
 #### Frequency: Daily<br>
 #### Meeting length: 10 minutes <br>
 
-## MIM  
+UFM,AHR,SM,MU
+## UFM 
 Daily Task Progress:
 ------------
        1. Analysis on creating user profile is on going but not completed yet. bugs on
@@ -14,7 +15,7 @@ Impediments:<br>
        1. Found some bugs(system was not redirecting proper html template during
           sorting) but it is solved later
 
-## IJM  
+## AHR
 Daily Task Progress:
 ------------
        i. Analysis on product offer method is completed
@@ -24,40 +25,20 @@ Impediments:<br>
        1. Didn't found any issue.
 
 
-## TH  
+## SM
 Daily Task Progress:
 ------------
-       1. Analysis on creating live chat facilities and new events creating but not completed yet.
+       1. Analysis on Analysis on Home page design.
 
 Impediments:<br>
 -----------
-       1. Found some bugs in creating live chatting and creating new events.
+       1. major part of the Page.
 
-## RRS  
+## MU
 Daily Task Progress:
 ------------
-       1. Analysis on payment method not completed.
+       1. Analysis on Home page design(Extra feature).
 
 Impediments:<br>
 -----------
-       1. Found some issues in integrating SSLCommerge and dependency on shopping cart.
-
-## TTP  
-Daily Task Progress:
-------------
-       1. Analysis of the product search method is ongoing but not completed yet. Bugs on
-          blog post adding page are fixed and integrated with the main project
-
-Impediments:<br>
------------
-       1. Found some bugs to integrate the blogging app with the main project.
-
-
-## MSA
-Daily Task Progress:
-------------
-       1. Analysis on creating shopping cart started. Some problems with fetching data from DB.
-
-Impediments:<br>
------------
-       1. Generated some errors while linking with Database, working on it.
+       1. some part of the ui.
