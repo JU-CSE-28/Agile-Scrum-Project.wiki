@@ -3,26 +3,23 @@
 #### Frequency: Daily<br>
 #### Meeting length: 10 minutes <br>
 
-UFM,AHR,SM,MU
 ## UFM 
 Daily Task Progress:
 ------------
-       1. Analysis on creating user profile is on going but not completed yet. bugs on
-          product sorting page are fixed and integrated with main project
+       1. Analysis on creating Signup page of our main project.
 
 Impediments:<br>
 -----------
-       1. Found some bugs(system was not redirecting proper html template during
-          sorting) but it is solved later
+       1. signup page by html and css.
 
 ## AHR
 Daily Task Progress:
 ------------
-       i. Analysis on product offer method is completed
+       i. Analysis on Login and Auth.
 
 Impediments:<br>
 -----------
-       1. Didn't found any issue.
+       1. complete his full task.
 
 
 ## SM
