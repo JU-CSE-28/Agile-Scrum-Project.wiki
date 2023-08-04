@@ -6,7 +6,7 @@
 ## UFM 
 Daily Task Progress:
 ------------
-       1. Analysis on creating Signup page of our main project.
+       1. Analysis on creating Login and Auth. Signup page of our main project.
 
 Impediments:<br>
 -----------
@@ -15,7 +15,7 @@ Impediments:<br>
 ## AHR
 Daily Task Progress:
 ------------
-       i. Analysis on Login and Auth.
+       i. Analysis on Signup page of our main project.
 
 Impediments:<br>
 -----------
